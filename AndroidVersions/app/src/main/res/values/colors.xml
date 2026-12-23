@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="row_even">#E8F5E9</color>
+    <color name="row_odd">#E3F2FD</color>
+</resources>
